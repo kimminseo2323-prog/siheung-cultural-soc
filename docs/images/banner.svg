@@ -4,7 +4,7 @@
 <filter id="s" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#141414" flood-opacity=".10"/></filter></defs>
 <rect x="1" y="1" width="1198" height="358" rx="20" fill="#FBFAF7"/><rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#g)"/>
 <rect x="1" y="1" width="1198" height="358" rx="20" fill="none" stroke="#E3DDD2" stroke-width="2"/>
-<rect x="1" y="1" width="8" height="358" rx="4" fill="#D6336C"/>
+<clipPath id="fr"><rect x="1" y="1" width="1198" height="358" rx="20"/></clipPath><rect x="1" y="1" width="8" height="358" fill="#D6336C" clip-path="url(#fr)"/>
 <text x="52" y="61" font-family="'JetBrains Mono','SFMono-Regular',Consolas,Menlo,'Apple SD Gothic Neo','Malgun Gothic',monospace" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#A61E4D">PUBLIC DATA · 라임솔루션 · 시흥시 · 2023.07–10 · 단독</text>
 <text x="50" y="107" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="29.0" font-weight="800" letter-spacing="-1" fill="#141414">시흥시 문화생활 SOC 분석모형</text>
 <text x="52" y="156" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="16.0" fill="#3B372F">카드 소비로 문화 수요를 재고</text><text x="52" y="179" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="16.0" fill="#3B372F">공급·접근성과 겹쳐 결핍지역을 찾았습니다</text>
